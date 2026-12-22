@@ -4,66 +4,97 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kemz | 키메라를 만들어라, 미니게임 마스터</title>
-<meta name="description" content="몬스터를 먹고 DNA로 몸을 바꿔라! 끝없이 변신하는 슬라임 도트 액션 로그라이트">
-<meta property="og:title" content="키메라를 만들어라">
-<meta property="og:description" content="몬스터를 먹고 DNA로 몸을 바꿔라! 끝없이 변신하는 슬라임 도트 액션 로그라이트">
-<meta property="og:image" content="https://kemz-k.github.io/cover.jpg">
+<meta name="description" content="Kemz가 만든 모바일 게임, 키메라를 만들어라와 미니게임 마스터를 소개합니다.">
+<meta property="og:title" content="Kemz의 게임">
+<meta property="og:description" content="키메라를 만들어라 · 미니게임 마스터">
+<meta property="og:image" content="https://kemz-k.github.io/share.jpg">
 <meta property="og:url" content="https://kemz-k.github.io/">
-<link rel="icon" href="icon.png">
+<link rel="icon" href="kemz.png">
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#0d1a16;color:#e9f3e6;font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.7;word-break:keep-all}
-main,footer{max-width:960px;margin:0 auto;padding:0 20px}
+body{margin:0;background:#15171c;color:#eceef2;font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.7;word-break:keep-all}
+header,main,footer{max-width:1080px;margin:0 auto;padding:0 20px}
 img{display:block;width:100%;height:auto}
-.cover{max-width:1024px;margin:0 auto}
-h1{font-size:clamp(1.8rem,6vw,2.8rem);line-height:1.25;margin:32px 0 8px;color:#d9f7c9}
-.lead{font-size:1.15rem;margin:0 0 24px;max-width:36em}
-.get{display:inline-block;background:#3fae62;color:#07150c;font-weight:700;font-size:1.1rem;text-decoration:none;padding:14px 26px;border:3px solid #7fe39a;border-radius:6px}
-.get:hover{background:#56c878}
-a:focus-visible{outline:3px solid #ffd98a;outline-offset:3px}
-.note{font-size:.95rem;color:#a9bfae;margin:12px 0 40px}
-.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-bottom:40px}
-.shots img{border-radius:6px}
-.next{border-top:1px solid #2b4438;padding-top:32px}
-.next h2{font-size:clamp(1.6rem,5vw,2.3rem);line-height:1.25;margin:0 0 8px;color:#ffd27a}
-.soon{display:inline-block;color:#ffd27a;border:2px solid #b98232;border-radius:6px;padding:8px 16px;font-weight:700;margin:0 0 28px}
+h1{font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.25;margin:36px 0 24px}
+.a{--c:#7fe39a}
+.b{--c:#ffc95c}
+.games{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:56px}
+.game{display:flex;flex-direction:column;background:#20242c;border-radius:10px;overflow:hidden}
+.body{display:flex;flex-direction:column;flex:1;padding:20px 24px 24px}
+.game h2{font-size:1.7rem;line-height:1.3;margin:0 0 8px;color:var(--c)}
+.game p{margin:0}
+.game .text{flex:1;margin-bottom:20px}
+.get,.soon{display:block;text-align:center;font-weight:700;font-size:1.05rem;padding:12px 16px;border:2px solid var(--c);border-radius:6px}
+.get{background:var(--c);color:#14171b;text-decoration:none}
+.get:hover{filter:brightness(1.1)}
+.soon{color:var(--c)}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.game .note{font-size:.92rem;color:#b3b9c4;margin-top:10px;text-align:center}
+.shots{margin-bottom:48px}
+.shots h2{font-size:1.35rem;margin:0 0 14px;color:var(--c)}
+.grid{display:grid;gap:14px}
+.grid img{border-radius:6px}
+.wide{grid-template-columns:repeat(2,1fr)}
 .tall{grid-template-columns:repeat(4,1fr)}
-.en{border-top:1px solid #2b4438;padding:28px 0 12px}
-.en h2{margin:0 0 6px;font-size:1.3rem;color:#d9f7c9}
-.en p{margin:0;max-width:40em}
-footer{border-top:1px solid #2b4438;margin-top:24px;padding-top:20px;padding-bottom:40px;font-size:.95rem;color:#a9bfae}
-footer a{color:#8fe0a8}
-@media(max-width:640px){.shots{grid-template-columns:1fr}.tall{grid-template-columns:repeat(2,1fr);gap:12px}.get{display:block;text-align:center}}
+.en{display:grid;grid-template-columns:1fr 1fr;gap:24px;border-top:1px solid #363c48;padding:28px 0}
+.en h2{margin:0 0 6px;font-size:1.15rem;color:var(--c)}
+.en p{margin:0}
+footer{border-top:1px solid #363c48;padding-top:20px;padding-bottom:40px;font-size:.95rem;color:#b3b9c4}
+footer a{color:#eceef2}
+@media(max-width:700px){.games,.en{grid-template-columns:1fr}.tall{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
-<img class="cover" src="cover.jpg" width="1024" height="500" alt="버섯갓과 박쥐날개를 단 슬라임과 몬스터들">
+<header><h1>Kemz의 게임</h1></header>
 <main>
-<h1>키메라를 만들어라</h1>
-<p class="lead">몬스터를 먹고 DNA로 몸을 바꿔라! 작은 슬라임이 버섯갓을 쓰고, 박쥐날개를 달고, 번개뿔을 얻으며 끝없이 변신하는 도트 액션 로그라이트입니다.</p>
+<div class="games">
+<article class="game a">
+<img src="cover.jpg" width="1024" height="500" alt="버섯갓과 박쥐날개를 단 슬라임과 몬스터들">
+<div class="body">
+<h2>키메라를 만들어라</h2>
+<p class="text">몬스터를 먹고 DNA로 몸을 바꿔라! 버섯갓, 박쥐날개, 번개뿔을 얻으며 끝없이 변신하는 슬라임 도트 액션 로그라이트입니다.</p>
 <a class="get" href="https://play.google.com/store/apps/details?id=com.kemz.chimera">Google Play에서 받기</a>
 <p class="note">Android · 무료 (광고 포함, 인앱 구매)</p>
-<div class="shots">
-<img src="shot3.jpg" width="1280" height="720" alt="슬라임의 팔, 몸통, 다리에 DNA를 붙이는 화면">
-<img src="shot2.jpg" width="1280" height="720" alt="용암 지대에서 몬스터 무리와 싸우는 장면">
+</div>
+</article>
+<article class="game b">
+<img src="mini_cover.jpg" width="1024" height="500" alt="미니게임 마스터 제목과 오리 사격, 과녁 조준, 우주 보스전 화면">
+<div class="body">
+<h2>미니게임 마스터</h2>
+<p class="text">5초 안에 끝내라! 오리 사격부터 석양의 결투까지, 100가지 초스피드 미니게임을 모으고 보스를 물리치는 도트 게임입니다.</p>
+<span class="soon">출시 준비 중</span>
+<p class="note">Android · 무료 (광고 포함, 인앱 구매)</p>
+</div>
+</article>
+</div>
+<section class="shots a">
+<h2>키메라를 만들어라 게임 화면</h2>
+<div class="grid wide">
+<img src="shot3.jpg" width="1280" height="720" alt="슬라임의 팔, 몸통, 다리에 DNA를 붙이는 화면" loading="lazy">
+<img src="shot2.jpg" width="1280" height="720" alt="용암 지대에서 몬스터 무리와 싸우는 장면" loading="lazy">
 <img src="shot5.jpg" width="1280" height="720" alt="보라색 마법진이 있는 방에서 보스와 싸우는 장면" loading="lazy">
 <img src="shot6.jpg" width="1280" height="720" alt="모은 몬스터를 보여 주는 도감 화면" loading="lazy">
 </div>
-<section class="next">
-<h2>미니게임 마스터</h2>
-<p class="lead">5초 안에 끝내라! 오리 사격부터 석양의 결투까지, 100가지 초스피드 미니게임을 모으고 보스를 물리치는 게임입니다.</p>
-<p class="soon">Android 출시 준비 중</p>
-<div class="shots tall">
+</section>
+<section class="shots b">
+<h2>미니게임 마스터 게임 화면</h2>
+<div class="grid tall">
 <img src="mini1.jpg" width="540" height="960" alt="축제 사격장에서 오리를 맞히는 미니게임" loading="lazy">
 <img src="mini2.jpg" width="540" height="960" alt="숲에서 과녁을 조준하는 랜덤 러시 화면" loading="lazy">
 <img src="mini3.jpg" width="540" height="960" alt="우주에서 로켓으로 게임 마왕과 싸우는 보스전" loading="lazy">
 <img src="mini8.jpg" width="540" height="960" alt="모은 미니게임을 고르는 컬렉션 화면" loading="lazy">
 </div>
 </section>
-<section class="en" lang="en">
+<div class="en" lang="en">
+<section class="a">
 <h2>Chimera Maker: Slime Evolution</h2>
-<p>A pixel-art action roguelite. Eat the monsters you defeat and reshape your slime with their DNA. Playable in Korean, English, Japanese and Chinese.</p>
+<p>A pixel-art action roguelite. Eat the monsters you defeat and reshape your slime with their DNA.</p>
 </section>
+<section class="b">
+<h2>Minigame Master</h2>
+<p>100 pixel-art minigames, each over in seconds. Collect them all and beat the bosses. Coming soon to Android.</p>
+</section>
+</div>
 </main>
 <footer>Kemz · <a href="https://sites.google.com/view/chimera-privacy/%ED%99%88">키메라를 만들어라 개인정보처리방침</a></footer>
 </body>
